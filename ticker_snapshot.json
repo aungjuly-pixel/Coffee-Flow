@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-01T10:00:20.380674+00:00",
-  "arabica_spot_cents_lb": 272.7,
-  "arabica_change_pct": -2.9,
+  "timestamp": "2026-12-02T16:54:20.641077+00:00",
+  "arabica_spot_cents_lb": 264.3,
+  "arabica_change_pct": -1.1,
   "arabica_up": false,
-  "sma20": 278.15,
-  "sma50": 287.04,
-  "robusta_price_mt": 3133,
-  "robusta_change_pct": -2.9,
+  "sma20": 275.93,
+  "sma50": 286.7,
+  "robusta_price_mt": 3037,
+  "robusta_change_pct": -1.1,
   "robusta_up": false,
-  "ice_stocks": "294k",
+  "ice_stocks": "298k",
   "ice_stocks_up": true,
   "ice_stocks_detail": {
-    "short_label": "294k",
+    "short_label": "298k",
     "is_up": true,
     "status_badge": "ACCUMULATION",
-    "report_date": "2026-11-30",
-    "total_bags": 293883,
+    "report_date": "2026-12-01",
+    "total_bags": 298370,
     "top_ports": [
       {
         "code": "ANT",
         "label": "Antwerp Port (EU Warehouse)",
-        "bags": 252863,
-        "delta": "+3.6%",
+        "bags": 257670,
+        "delta": "+1.9%",
         "share_pct": 86
       },
       {
@@ -49,14 +49,14 @@
         "code": "NOLA",
         "label": "New Orleans (US Gulf)",
         "bags": 2292,
-        "delta": "-8.9%",
+        "delta": "Unchanged",
         "share_pct": 3
       },
       {
         "code": "NY",
         "label": "New York (US Terminal)",
-        "bags": 890,
-        "delta": "Unchanged",
+        "bags": 570,
+        "delta": "-36.0%",
         "share_pct": 3
       },
       {
@@ -75,65 +75,53 @@
       }
     ]
   },
-  "usd_brl": 5.57,
-  "usd_brl_change_pct": 0.19,
+  "usd_brl": 5.58,
+  "usd_brl_change_pct": 0.26,
   "usd_brl_up": true,
   "market_status": "ACTIVE",
   "benchmark": "ICE KC=F / RC",
   "chart_history": [
     {
-      "time": "2025-11-28",
-      "close": 413.0,
-      "sma20": 406.99,
-      "sma50": 399.28
-    },
-    {
-      "time": "2025-12-01",
-      "close": 411.5,
-      "sma20": 407.96,
-      "sma50": 399.57
-    },
-    {
       "time": "2025-12-02",
       "close": 405.55,
       "sma20": 407.91,
-      "sma50": 399.7
+      "sma50": 400.07
     },
     {
       "time": "2025-12-03",
       "close": 403.75,
       "sma20": 407.83,
-      "sma50": 399.79
+      "sma50": 400.16
     },
     {
       "time": "2025-12-04",
       "close": 411.95,
       "sma20": 407.75,
-      "sma50": 400.06
+      "sma50": 400.42
     },
     {
       "time": "2025-12-05",
       "close": 406.25,
       "sma20": 408.22,
-      "sma50": 400.19
+      "sma50": 400.54
     },
     {
       "time": "2025-12-08",
       "close": 396.05,
       "sma20": 407.64,
-      "sma50": 400.1
+      "sma50": 400.45
     },
     {
       "time": "2025-12-09",
       "close": 394.2,
       "sma20": 406.61,
-      "sma50": 399.98
+      "sma50": 400.32
     },
     {
       "time": "2025-12-10",
       "close": 400.8,
       "sma20": 405.51,
-      "sma50": 400.0
+      "sma50": 400.33
     },
     {
       "time": "2025-12-11",
@@ -1592,6 +1580,18 @@
       "close": 272.7,
       "sma20": 278.15,
       "sma50": 287.04
+    },
+    {
+      "time": "2026-12-01",
+      "close": 267.25,
+      "sma20": 276.91,
+      "sma50": 286.86
+    },
+    {
+      "time": "2026-12-02",
+      "close": 264.3,
+      "sma20": 275.93,
+      "sma50": 286.7
     }
   ],
   "cot_history": [
