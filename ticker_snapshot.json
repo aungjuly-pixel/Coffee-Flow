@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-12-02T16:54:20.641077+00:00",
-  "arabica_spot_cents_lb": 264.3,
-  "arabica_change_pct": -1.1,
-  "arabica_up": false,
-  "sma20": 275.93,
-  "sma50": 286.7,
-  "robusta_price_mt": 3037,
-  "robusta_change_pct": -1.1,
-  "robusta_up": false,
-  "ice_stocks": "298k",
+  "timestamp": "2026-12-03T21:03:09.976705+00:00",
+  "arabica_spot_cents_lb": 270.6,
+  "arabica_change_pct": 0.09,
+  "arabica_up": true,
+  "sma20": 275.77,
+  "sma50": 286.71,
+  "robusta_price_mt": 3109,
+  "robusta_change_pct": 0.09,
+  "robusta_up": true,
+  "ice_stocks": "327k",
   "ice_stocks_up": true,
   "ice_stocks_detail": {
-    "short_label": "298k",
+    "short_label": "327k",
     "is_up": true,
     "status_badge": "ACCUMULATION",
-    "report_date": "2026-12-01",
-    "total_bags": 298370,
+    "report_date": "2026-12-03",
+    "total_bags": 327085,
     "top_ports": [
       {
         "code": "ANT",
         "label": "Antwerp Port (EU Warehouse)",
-        "bags": 257670,
-        "delta": "+1.9%",
-        "share_pct": 86
+        "bags": 286535,
+        "delta": "+6.6%",
+        "share_pct": 88
       },
       {
         "code": "HOU",
         "label": "Houston Terminal (US Gulf)",
         "bags": 25632,
         "delta": "Unchanged",
-        "share_pct": 9
+        "share_pct": 8
       },
       {
         "code": "MIAMI",
@@ -41,8 +41,8 @@
       {
         "code": "HA/BR",
         "label": "Hamburg / Bremen (DE)",
-        "bags": 6024,
-        "delta": "Unchanged",
+        "bags": 5874,
+        "delta": "-2.5%",
         "share_pct": 3
       },
       {
@@ -56,7 +56,7 @@
         "code": "NY",
         "label": "New York (US Terminal)",
         "bags": 570,
-        "delta": "-36.0%",
+        "delta": "Unchanged",
         "share_pct": 3
       },
       {
@@ -75,59 +75,53 @@
       }
     ]
   },
-  "usd_brl": 5.58,
-  "usd_brl_change_pct": 0.26,
+  "usd_brl": 5.67,
+  "usd_brl_change_pct": 1.44,
   "usd_brl_up": true,
   "market_status": "ACTIVE",
   "benchmark": "ICE KC=F / RC",
   "chart_history": [
     {
-      "time": "2025-12-02",
-      "close": 405.55,
-      "sma20": 407.91,
-      "sma50": 400.07
-    },
-    {
       "time": "2025-12-03",
       "close": 403.75,
       "sma20": 407.83,
-      "sma50": 400.16
+      "sma50": 400.67
     },
     {
       "time": "2025-12-04",
       "close": 411.95,
       "sma20": 407.75,
-      "sma50": 400.42
+      "sma50": 400.92
     },
     {
       "time": "2025-12-05",
       "close": 406.25,
       "sma20": 408.22,
-      "sma50": 400.54
+      "sma50": 401.04
     },
     {
       "time": "2025-12-08",
       "close": 396.05,
       "sma20": 407.64,
-      "sma50": 400.45
+      "sma50": 400.93
     },
     {
       "time": "2025-12-09",
       "close": 394.2,
       "sma20": 406.61,
-      "sma50": 400.32
+      "sma50": 400.79
     },
     {
       "time": "2025-12-10",
       "close": 400.8,
       "sma20": 405.51,
-      "sma50": 400.33
+      "sma50": 400.79
     },
     {
       "time": "2025-12-11",
       "close": 405.45,
       "sma20": 405.6,
-      "sma50": 400.43
+      "sma50": 400.89
     },
     {
       "time": "2025-12-12",
@@ -1589,15 +1583,21 @@
     },
     {
       "time": "2026-12-02",
-      "close": 264.3,
-      "sma20": 275.93,
-      "sma50": 286.7
+      "close": 270.35,
+      "sma20": 276.23,
+      "sma50": 286.82
+    },
+    {
+      "time": "2026-12-03",
+      "close": 270.6,
+      "sma20": 275.77,
+      "sma50": 286.71
     }
   ],
   "cot_history": [
     {
       "date": "2025-12-02",
-      "spot": 405.55,
+      "spot": 270.6,
       "commercial_net": -34854,
       "managed_money_net": 37571,
       "small_spec_net": 1618,
