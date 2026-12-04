@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-03T21:03:09.976705+00:00",
-  "arabica_spot_cents_lb": 270.6,
-  "arabica_change_pct": 0.09,
-  "arabica_up": true,
-  "sma20": 275.77,
-  "sma50": 286.71,
-  "robusta_price_mt": 3109,
-  "robusta_change_pct": 0.09,
-  "robusta_up": true,
+  "timestamp": "2026-12-04T10:42:51.856318+00:00",
+  "arabica_spot_cents_lb": 269.55,
+  "arabica_change_pct": -2.11,
+  "arabica_up": false,
+  "sma20": 275.63,
+  "sma50": 286.69,
+  "robusta_price_mt": 3097,
+  "robusta_change_pct": -2.11,
+  "robusta_up": false,
   "ice_stocks": "327k",
   "ice_stocks_up": true,
   "ice_stocks_detail": {
@@ -75,59 +75,53 @@
       }
     ]
   },
-  "usd_brl": 5.67,
-  "usd_brl_change_pct": 1.44,
+  "usd_brl": 5.65,
+  "usd_brl_change_pct": 1.05,
   "usd_brl_up": true,
   "market_status": "ACTIVE",
   "benchmark": "ICE KC=F / RC",
   "chart_history": [
     {
-      "time": "2025-12-03",
-      "close": 403.75,
-      "sma20": 407.83,
-      "sma50": 400.67
-    },
-    {
       "time": "2025-12-04",
       "close": 411.95,
       "sma20": 407.75,
-      "sma50": 400.92
+      "sma50": 401.16
     },
     {
       "time": "2025-12-05",
       "close": 406.25,
       "sma20": 408.22,
-      "sma50": 401.04
+      "sma50": 401.28
     },
     {
       "time": "2025-12-08",
       "close": 396.05,
       "sma20": 407.64,
-      "sma50": 400.93
+      "sma50": 401.16
     },
     {
       "time": "2025-12-09",
       "close": 394.2,
       "sma20": 406.61,
-      "sma50": 400.79
+      "sma50": 401.01
     },
     {
       "time": "2025-12-10",
       "close": 400.8,
       "sma20": 405.51,
-      "sma50": 400.79
+      "sma50": 401.01
     },
     {
       "time": "2025-12-11",
       "close": 405.45,
       "sma20": 405.6,
-      "sma50": 400.89
+      "sma50": 401.1
     },
     {
       "time": "2025-12-12",
       "close": 397.2,
       "sma20": 405.38,
-      "sma50": 400.81
+      "sma50": 401.02
     },
     {
       "time": "2025-12-15",
@@ -1589,15 +1583,21 @@
     },
     {
       "time": "2026-12-03",
-      "close": 270.6,
-      "sma20": 275.77,
-      "sma50": 286.71
+      "close": 275.35,
+      "sma20": 276.01,
+      "sma50": 286.81
+    },
+    {
+      "time": "2026-12-04",
+      "close": 269.55,
+      "sma20": 275.63,
+      "sma50": 286.69
     }
   ],
   "cot_history": [
     {
       "date": "2025-12-02",
-      "spot": 270.6,
+      "spot": 269.55,
       "commercial_net": -34854,
       "managed_money_net": 37571,
       "small_spec_net": 1618,
