@@ -1,56 +1,56 @@
 {
-  "timestamp": "2026-12-05T02:58:35.588790+00:00",
+  "timestamp": "2026-12-08T07:10:05.265344+00:00",
   "count": 5,
   "articles": [
+    {
+      "title": "Ecuador Study Finds Genetic Discrepancies in Premium Seed Lots",
+      "summary": "Researchers and coffee producers at a specialty coffee farm in Ecuador used genetic testing to investigate unexpected differences among plants grown...",
+      "url": "https://dailycoffeenews.com/2026/12/07/ecuador-study-finds-genetic-discrepancies-in-premium-seed-lots/",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/coffee-plant-620x389.jpg",
+      "source": "Daily Coffee News",
+      "region": "Global Trade",
+      "category": "Market Wire",
+      "timeAgo": "14h ago"
+    },
+    {
+      "title": "Automation by necessity: Nuova Simonelli expands C-Automation platform",
+      "summary": "C-Automation was originally only available with the NUOVA Aurelia espresso machine. Image: Simonelli Group. Nuova Simonelli is extending C-Automation...",
+      "url": "https://www.gcrmag.com/automation-by-necessity-nuova-simonelli-expands-c-automation-platform/",
+      "image": "https://www.gcrmag.com/wp-content/uploads/2026/12/Simonelli-1-new.jpg",
+      "source": "Global Coffee Report",
+      "region": "Commercial & Futures",
+      "category": "Industry",
+      "timeAgo": "1d ago"
+    },
+    {
+      "title": "With Fun Coffee Tins, Earnest Pursuit is Giving it an Honest Go in New York",
+      "summary": "A new specialty coffee company called Earnest Pursuit is proving its mettle with tin in New York City, selling freshly roasted coffees in fun, reusable...",
+      "url": "https://dailycoffeenews.com/2026/12/07/with-fun-coffee-tins-earnest-pursuit-is-giving-it-an-honest-go-in-new-york/",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Earnest-Pursuit-Coffee-tins-front-2-620x453.jpg",
+      "source": "Daily Coffee News",
+      "region": "Global Trade",
+      "category": "Market Wire",
+      "timeAgo": "17h ago"
+    },
+    {
+      "title": "US-listed company bets big on Indonesian Robusta",
+      "summary": "Image: Ismail Rajo/stock.adobe.com. United States-based (US) Rapide Group has announced its intention to acquire an Indonesian coffee processor and...",
+      "url": "https://www.gcrmag.com/us-listed-company-bets-big-on-indonesian-robusta/",
+      "image": "https://www.gcrmag.com/wp-content/uploads/2026/12/AdobeStock_2108319140.jpeg",
+      "source": "Global Coffee Report",
+      "region": "Commercial & Futures",
+      "category": "Industry",
+      "timeAgo": "1d ago"
+    },
     {
       "title": "Researchers Explore Coffee Cherry Yeasts for Probiotic Applications",
       "summary": "Coffee cherries may hold untapped potential as a source of probiotic ingredients, according to a new study from Ecuador. In laboratory tests, naturally...",
       "url": "https://dailycoffeenews.com/2026/12/04/researchers-explore-coffee-cherry-yeasts-for-probiotic-applications/",
-      "image": "/coffee_hero2.jpg",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/10/coffee-cherry-620x412.jpg",
       "source": "Daily Coffee News",
       "region": "Global Trade",
       "category": "Market Wire",
-      "timeAgo": "12h ago"
-    },
-    {
-      "title": "Nestlé Australia expands Nescafé Café Menu production with US$50.4m investment",
-      "summary": "Image: Nestlé. Nestlé Australia has invested $76 million (approximately US$50.4 million) in its Smithtown manufacturing facility in New South Wales,...",
-      "url": "https://www.gcrmag.com/nestle-australia-expands-nescafe-cafe-menu-production-with-us50-4m-investment/",
-      "image": "https://www.gcrmag.com/wp-content/uploads/2026/12/Nestle-Milo-Smithtown-7.jpg",
-      "source": "Global Coffee Report",
-      "region": "Commercial & Futures",
-      "category": "Industry",
-      "timeAgo": "2d ago"
-    },
-    {
-      "title": "Weekly Coffee News: New from Weber Workshops + Fairtrade’s Fairer Futures",
-      "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at...",
-      "url": "https://dailycoffeenews.com/2026/12/04/weekly-coffee-news-new-from-weber-workshops-fairtrades-fairer-futures/",
-      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Weber-Ren-matcha-tool-620x413.jpg",
-      "source": "Daily Coffee News",
-      "region": "Global Trade",
-      "category": "Market Wire",
-      "timeAgo": "13h ago"
-    },
-    {
-      "title": "Coffee Watch names Rainforest Alliance as top certification scheme",
-      "summary": "Image: Repina Valeriya/stock.adobe.com. A new independent assessment by non-profit watchdog Coffee Watch has ranked Rainforest Alliance first among 25...",
-      "url": "https://www.gcrmag.com/coffee-watch-names-rainforest-alliance-as-top-certification-scheme/",
-      "image": "https://www.gcrmag.com/wp-content/uploads/2026/12/AdobeStock_305684292_Editorial_Use_Only.jpeg",
-      "source": "Global Coffee Report",
-      "region": "Commercial & Futures",
-      "category": "Industry",
-      "timeAgo": "2d ago"
-    },
-    {
-      "title": "Design Details: A New Look for an Old Home at Hibrew Coffee in Bandung, Indonesia",
-      "summary": "Welcome to Design Details, an ongoing editorial feature in Daily Coffee News focused on individual examples of coffee shop architecture, interior...",
-      "url": "https://dailycoffeenews.com/2026/12/03/design-details-a-new-look-for-an-old-home-at-hibrew-coffee-in-bandung-indonesia/",
-      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/10/Hi-Brew-Final-9-620x414.jpg",
-      "source": "Daily Coffee News",
-      "region": "Global Trade",
-      "category": "Market Wire",
-      "timeAgo": "1d ago"
+      "timeAgo": "3d ago"
     }
   ]
 }
