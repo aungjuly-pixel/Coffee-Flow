@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-08T07:10:04.505190+00:00",
-  "arabica_spot_cents_lb": 273.1,
-  "arabica_change_pct": 0.42,
+  "timestamp": "2026-12-09T05:57:18.766437+00:00",
+  "arabica_spot_cents_lb": 273.65,
+  "arabica_change_pct": 0.2,
   "arabica_up": true,
   "sma20": 275.41,
-  "sma50": 286.63,
-  "robusta_price_mt": 2780,
-  "robusta_change_pct": -4.14,
+  "sma50": 286.33,
+  "robusta_price_mt": 2723,
+  "robusta_change_pct": -2.05,
   "robusta_up": false,
-  "ice_stocks": "371k",
+  "ice_stocks": "375k",
   "ice_stocks_up": true,
   "ice_stocks_detail": {
-    "short_label": "371k",
+    "short_label": "375k",
     "is_up": true,
     "status_badge": "ACCUMULATION",
-    "report_date": "2026-12-07",
-    "total_bags": 370544,
+    "report_date": "2026-12-08",
+    "total_bags": 375341,
     "top_ports": [
       {
         "code": "ANT",
         "label": "Antwerp Port (EU Warehouse)",
-        "bags": 330494,
-        "delta": "+12.0%",
+        "bags": 335541,
+        "delta": "+1.5%",
         "share_pct": 89
       },
       {
@@ -48,8 +48,8 @@
       {
         "code": "NOLA",
         "label": "New Orleans (US Gulf)",
-        "bags": 1792,
-        "delta": "-21.8%",
+        "bags": 1542,
+        "delta": "-14.0%",
         "share_pct": 3
       },
       {
@@ -75,65 +75,59 @@
       }
     ]
   },
-  "usd_brl": 5.68,
-  "usd_brl_change_pct": -0.32,
-  "usd_brl_up": false,
+  "usd_brl": 5.71,
+  "usd_brl_change_pct": 0.39,
+  "usd_brl_up": true,
   "market_status": "ACTIVE",
   "benchmark": "ICE KC=F / RC",
   "chart_history": [
     {
-      "time": "2025-12-05",
-      "close": 406.25,
-      "sma20": 408.22,
-      "sma50": 402.37
-    },
-    {
       "time": "2025-12-08",
       "close": 396.05,
       "sma20": 407.64,
-      "sma50": 402.22
+      "sma50": 402.63
     },
     {
       "time": "2025-12-09",
       "close": 394.2,
       "sma20": 406.61,
-      "sma50": 402.04
+      "sma50": 402.43
     },
     {
       "time": "2025-12-10",
       "close": 400.8,
       "sma20": 405.51,
-      "sma50": 402.01
+      "sma50": 402.4
     },
     {
       "time": "2025-12-11",
       "close": 405.45,
       "sma20": 405.6,
-      "sma50": 402.09
+      "sma50": 402.46
     },
     {
       "time": "2025-12-12",
       "close": 397.2,
       "sma20": 405.38,
-      "sma50": 401.98
+      "sma50": 402.35
     },
     {
       "time": "2025-12-15",
       "close": 387.7,
       "sma20": 404.77,
-      "sma50": 401.68
+      "sma50": 402.04
     },
     {
       "time": "2025-12-16",
       "close": 379.3,
       "sma20": 403.61,
-      "sma50": 401.23
+      "sma50": 401.56
     },
     {
       "time": "2025-12-17",
       "close": 351.9,
       "sma20": 400.44,
-      "sma50": 400.24
+      "sma50": 400.55
     },
     {
       "time": "2025-12-18",
@@ -1592,6 +1586,12 @@
       "close": 273.1,
       "sma20": 275.41,
       "sma50": 286.63
+    },
+    {
+      "time": "2026-12-08",
+      "close": 273.65,
+      "sma20": 275.41,
+      "sma50": 286.33
     }
   ],
   "cot_history": [
