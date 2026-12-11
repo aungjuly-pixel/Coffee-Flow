@@ -1,7 +1,27 @@
 {
-  "timestamp": "2026-12-10T09:49:55.276229+00:00",
+  "timestamp": "2026-12-11T10:58:07.183689+00:00",
   "count": 5,
   "articles": [
+    {
+      "title": "Fair Mountain Coffee Roasters Climbs to Three New Jersey Cafes",
+      "summary": "Fair Mountain Coffee Roasters continues to reach for new peaks with the opening of a cafe in Florham Park, New Jersey. The new shop joins an existing...",
+      "url": "https://dailycoffeenews.com/2026/12/10/fair-mountain-coffee-roasters-climbs-to-three-new-jersey-cafes/",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Fair-Mountain-Coffee-Florham-Park-bar-1-620x437.jpg",
+      "source": "Daily Coffee News",
+      "region": "Global Trade",
+      "category": "Market Wire",
+      "timeAgo": "21h ago"
+    },
+    {
+      "title": "Climate change could cut specialty coffee quality and premiums, study finds",
+      "summary": "Image: sirisakboakaew/stock.adobe.com. Climate change could reduce the quality and value of specialty coffee from Guatemala‘s Antigua region, with new...",
+      "url": "https://www.gcrmag.com/climate-change-could-cut-specialty-coffee-quality-and-premiums-study-finds/",
+      "image": "https://www.gcrmag.com/wp-content/uploads/2026/12/AdobeStock_328112052.jpeg",
+      "source": "Global Coffee Report",
+      "region": "Commercial & Futures",
+      "category": "Industry",
+      "timeAgo": "6h ago"
+    },
     {
       "title": "Post-Brew Decaffeination Startup Caffree Lands $6 Million",
       "summary": "Biotechnology startup Caffree has raised $6 million in Series A funding to commercialize an enzyme-based technology designed to allow manufacturers to...",
@@ -10,17 +30,17 @@
       "source": "Daily Coffee News",
       "region": "Global Trade",
       "category": "Market Wire",
-      "timeAgo": "16h ago"
+      "timeAgo": "1d ago"
     },
     {
-      "title": "KOFI opens new coffee processing facility to strengthen Cambodia’s coffee industry",
-      "summary": "Image: Australian Ambassador to Cambodia Derek Yip. Cambodian coffee company KOFI has opened a new processing facility in Kandal Province aimed at...",
-      "url": "https://www.gcrmag.com/kofi-opens-new-coffee-processing-facility-to-strengthen-cambodias-coffee-industry/",
-      "image": "https://www.gcrmag.com/wp-content/uploads/2026/12/KOFI.jpeg",
+      "title": "Robusta claims record share of global coffee exports",
+      "summary": "Image: ICO. Robusta coffee accounted for more than 40 per cent of global green coffee exports for the first time on record in coffee year 2025/26,...",
+      "url": "https://www.gcrmag.com/robusta-claims-record-share-of-global-coffee-exports/",
+      "image": "https://www.gcrmag.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-11.36.19-am-1.jpg",
       "source": "Global Coffee Report",
       "region": "Commercial & Futures",
       "category": "Industry",
-      "timeAgo": "11h ago"
+      "timeAgo": "10h ago"
     },
     {
       "title": "The Hidden Costs of Experimental Processing: Who Pays When Innovation Fails?",
@@ -30,27 +50,7 @@
       "source": "Daily Coffee News",
       "region": "Global Trade",
       "category": "Market Wire",
-      "timeAgo": "19h ago"
-    },
-    {
-      "title": "Espressolab acquired in US$100 million deal",
-      "summary": "MAIR Group has secured a 70 per cent stake in Espressolab. Image: Erman Gunes/stock.adobe.com. The parent company of Turkish-based coffee chain...",
-      "url": "https://www.gcrmag.com/espressolab-acquired-in-us100-million-deal/",
-      "image": "https://www.gcrmag.com/wp-content/uploads/2026/12/AdobeStock_621799795_Editorial_Use_Only.jpeg",
-      "source": "Global Coffee Report",
-      "region": "Commercial & Futures",
-      "category": "Industry",
-      "timeAgo": "12h ago"
-    },
-    {
-      "title": "1–2 Cups of Coffee Linked to Lower Blood Clot Recurrence",
-      "summary": "A Norwegian study involving more than 2,000 patients found that people who reported drinking one or two cups of coffee daily had a 51% lower estimated...",
-      "url": "https://dailycoffeenews.com/2026/12/09/1-2-cups-of-coffee-linked-to-lower-blood-clot-recurrence/",
-      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/11/coffee-blood-clots-620x411.jpg",
-      "source": "Daily Coffee News",
-      "region": "Global Trade",
-      "category": "Market Wire",
-      "timeAgo": "19h ago"
+      "timeAgo": "1d ago"
     }
   ]
 }
