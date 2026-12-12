@@ -1,41 +1,41 @@
 {
-  "timestamp": "2026-12-11T10:58:05.254388+00:00",
-  "arabica_spot_cents_lb": 277.65,
-  "arabica_change_pct": -0.68,
+  "timestamp": "2026-12-12T11:16:36.916238+00:00",
+  "arabica_spot_cents_lb": 277.2,
+  "arabica_change_pct": -0.84,
   "arabica_up": false,
-  "sma20": 276.18,
-  "sma50": 285.68,
-  "robusta_price_mt": 2721,
-  "robusta_change_pct": -0.84,
+  "sma20": 276.15,
+  "sma50": 285.67,
+  "robusta_price_mt": 2644,
+  "robusta_change_pct": -3.64,
   "robusta_up": false,
-  "ice_stocks": "403k",
+  "ice_stocks": "414k",
   "ice_stocks_up": true,
   "ice_stocks_detail": {
-    "short_label": "403k",
+    "short_label": "414k",
     "is_up": true,
     "status_badge": "ACCUMULATION",
-    "report_date": "2026-12-10",
-    "total_bags": 403318,
+    "report_date": "2026-12-11",
+    "total_bags": 413877,
     "top_ports": [
       {
         "code": "ANT",
         "label": "Antwerp Port (EU Warehouse)",
-        "bags": 364113,
-        "delta": "+6.3%",
-        "share_pct": 90
+        "bags": 374922,
+        "delta": "+3.0%",
+        "share_pct": 91
       },
       {
         "code": "HOU",
         "label": "Houston Terminal (US Gulf)",
         "bags": 25357,
-        "delta": "-1.1%",
+        "delta": "Unchanged",
         "share_pct": 6
       },
       {
         "code": "MIAMI",
         "label": "Miami Terminal (US South)",
-        "bags": 6182,
-        "delta": "Unchanged",
+        "bags": 5932,
+        "delta": "-4.0%",
         "share_pct": 3
       },
       {
@@ -75,8 +75,8 @@
       }
     ]
   },
-  "usd_brl": 5.76,
-  "usd_brl_change_pct": 1.53,
+  "usd_brl": 5.78,
+  "usd_brl_change_pct": 1.74,
   "usd_brl_up": true,
   "market_status": "ACTIVE",
   "benchmark": "ICE KC=F / RC",
@@ -1589,20 +1589,12 @@
     },
     {
       "time": "2026-12-11",
-      "close": 277.65,
-      "sma20": 276.18,
-      "sma50": 285.68
+      "close": 277.2,
+      "sma20": 276.15,
+      "sma50": 285.67
     }
   ],
   "cot_history": [
-    {
-      "date": "2025-12-09",
-      "spot": 277.65,
-      "commercial_net": -34816,
-      "managed_money_net": 37675,
-      "small_spec_net": 1287,
-      "open_interest": 194281
-    },
     {
       "date": "2025-12-16",
       "spot": 379.3,
@@ -2010,27 +2002,35 @@
       "managed_money_net": 2660,
       "small_spec_net": -912,
       "open_interest": 175238
+    },
+    {
+      "date": "2026-12-08",
+      "spot": 273.65,
+      "commercial_net": -13260,
+      "managed_money_net": 1701,
+      "small_spec_net": -1071,
+      "open_interest": 170580
     }
   ],
   "cot_summary": {
-    "report_date": "2026-12-01",
+    "report_date": "2026-12-08",
     "commercial": {
-      "net": -13847,
-      "gross_long": 39214,
-      "gross_short": 53061,
-      "percentile_52w": 76
+      "net": -13260,
+      "gross_long": 38387,
+      "gross_short": 51647,
+      "percentile_52w": 78
     },
     "large_spec": {
-      "net": 2660,
-      "gross_long": 26753,
-      "gross_short": 24093,
+      "net": 1701,
+      "gross_long": 26091,
+      "gross_short": 24390,
       "percentile_52w": 0
     },
     "small_spec": {
-      "net": -912,
-      "gross_long": 6795,
-      "gross_short": 7707,
-      "percentile_52w": 3
+      "net": -1071,
+      "gross_long": 6432,
+      "gross_short": 7503,
+      "percentile_52w": 0
     }
   }
 }
