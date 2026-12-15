@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-12T11:16:36.916238+00:00",
-  "arabica_spot_cents_lb": 277.2,
-  "arabica_change_pct": -0.84,
+  "timestamp": "2026-12-15T15:31:26.094562+00:00",
+  "arabica_spot_cents_lb": 275.85,
+  "arabica_change_pct": -1.02,
   "arabica_up": false,
-  "sma20": 276.15,
-  "sma50": 285.67,
-  "robusta_price_mt": 2644,
-  "robusta_change_pct": -3.64,
+  "sma20": 275.91,
+  "sma50": 285.14,
+  "robusta_price_mt": 3170,
+  "robusta_change_pct": -1.02,
   "robusta_up": false,
-  "ice_stocks": "414k",
+  "ice_stocks": "427k",
   "ice_stocks_up": true,
   "ice_stocks_detail": {
-    "short_label": "414k",
+    "short_label": "427k",
     "is_up": true,
     "status_badge": "ACCUMULATION",
-    "report_date": "2026-12-11",
-    "total_bags": 413877,
+    "report_date": "2026-12-14",
+    "total_bags": 426872,
     "top_ports": [
       {
         "code": "ANT",
         "label": "Antwerp Port (EU Warehouse)",
-        "bags": 374922,
-        "delta": "+3.0%",
+        "bags": 387917,
+        "delta": "+3.5%",
         "share_pct": 91
       },
       {
@@ -35,7 +35,7 @@
         "code": "MIAMI",
         "label": "Miami Terminal (US South)",
         "bags": 5932,
-        "delta": "-4.0%",
+        "delta": "Unchanged",
         "share_pct": 3
       },
       {
@@ -76,64 +76,52 @@
     ]
   },
   "usd_brl": 5.78,
-  "usd_brl_change_pct": 1.74,
+  "usd_brl_change_pct": 0.65,
   "usd_brl_up": true,
   "market_status": "ACTIVE",
   "benchmark": "ICE KC=F / RC",
   "chart_history": [
     {
-      "time": "2025-12-11",
-      "close": 405.45,
-      "sma20": 405.6,
-      "sma50": 403.73
-    },
-    {
-      "time": "2025-12-12",
-      "close": 397.2,
-      "sma20": 405.38,
-      "sma50": 403.59
-    },
-    {
       "time": "2025-12-15",
       "close": 387.7,
       "sma20": 404.77,
-      "sma50": 403.23
+      "sma50": 403.73
     },
     {
       "time": "2025-12-16",
       "close": 379.3,
       "sma20": 403.61,
-      "sma50": 402.71
+      "sma50": 403.18
     },
     {
       "time": "2025-12-17",
       "close": 351.9,
       "sma20": 400.44,
-      "sma50": 401.63
+      "sma50": 402.04
     },
     {
       "time": "2025-12-18",
       "close": 345.45,
       "sma20": 397.49,
-      "sma50": 400.46
+      "sma50": 400.81
     },
     {
       "time": "2025-12-19",
       "close": 340.65,
       "sma20": 394.19,
-      "sma50": 399.24
+      "sma50": 399.53
     },
     {
       "time": "2025-12-22",
       "close": 347.35,
       "sma20": 391.56,
-      "sma50": 398.2
+      "sma50": 398.44
     },
     {
       "time": "2025-12-23",
       "close": 346.95,
       "sma20": 388.54,
-      "sma50": 397.44
+      "sma50": 397.39
     },
     {
       "time": "2025-12-24",
@@ -1592,6 +1580,18 @@
       "close": 277.2,
       "sma20": 276.15,
       "sma50": 285.67
+    },
+    {
+      "time": "2026-12-14",
+      "close": 278.7,
+      "sma20": 276.16,
+      "sma50": 285.47
+    },
+    {
+      "time": "2026-12-15",
+      "close": 275.85,
+      "sma20": 275.91,
+      "sma50": 285.14
     }
   ],
   "cot_history": [
