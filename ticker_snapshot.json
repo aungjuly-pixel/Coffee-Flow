@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-16T09:32:38.191120+00:00",
-  "arabica_spot_cents_lb": 280.7,
-  "arabica_change_pct": 0.72,
-  "arabica_up": true,
-  "sma20": 276.16,
-  "sma50": 285.23,
-  "robusta_price_mt": 3225,
-  "robusta_change_pct": 0.72,
-  "robusta_up": true,
-  "ice_stocks": "441k",
+  "timestamp": "2026-12-17T01:50:35.514594+00:00",
+  "arabica_spot_cents_lb": 273.45,
+  "arabica_change_pct": -2.58,
+  "arabica_up": false,
+  "sma20": 275.5,
+  "sma50": 284.61,
+  "robusta_price_mt": 3142,
+  "robusta_change_pct": -2.58,
+  "robusta_up": false,
+  "ice_stocks": "452k",
   "ice_stocks_up": true,
   "ice_stocks_detail": {
-    "short_label": "441k",
+    "short_label": "452k",
     "is_up": true,
     "status_badge": "ACCUMULATION",
-    "report_date": "2026-12-15",
-    "total_bags": 441219,
+    "report_date": "2026-12-16",
+    "total_bags": 452281,
     "top_ports": [
       {
         "code": "ANT",
         "label": "Antwerp Port (EU Warehouse)",
-        "bags": 402264,
-        "delta": "+3.7%",
+        "bags": 413326,
+        "delta": "+2.7%",
         "share_pct": 91
       },
       {
@@ -75,18 +75,12 @@
       }
     ]
   },
-  "usd_brl": 5.79,
-  "usd_brl_change_pct": 0.32,
+  "usd_brl": 5.78,
+  "usd_brl_change_pct": 0.2,
   "usd_brl_up": true,
   "market_status": "ACTIVE",
   "benchmark": "ICE KC=F / RC",
   "chart_history": [
-    {
-      "time": "2025-12-15",
-      "close": 387.7,
-      "sma20": 404.77,
-      "sma50": 403.95
-    },
     {
       "time": "2025-12-16",
       "close": 379.3,
@@ -1592,17 +1586,15 @@
       "close": 280.7,
       "sma20": 276.16,
       "sma50": 285.23
+    },
+    {
+      "time": "2026-12-16",
+      "close": 273.45,
+      "sma20": 275.5,
+      "sma50": 284.61
     }
   ],
   "cot_history": [
-    {
-      "date": "2025-12-16",
-      "spot": 379.3,
-      "commercial_net": -30643,
-      "managed_money_net": 34020,
-      "small_spec_net": 571,
-      "open_interest": 192007
-    },
     {
       "date": "2025-12-23",
       "spot": 346.95,
@@ -2010,27 +2002,35 @@
       "managed_money_net": 1701,
       "small_spec_net": -1071,
       "open_interest": 170580
+    },
+    {
+      "date": "2026-12-14",
+      "spot": 278.7,
+      "commercial_net": -15216,
+      "managed_money_net": 1371,
+      "small_spec_net": -596,
+      "open_interest": 171018
     }
   ],
   "cot_summary": {
-    "report_date": "2026-12-08",
+    "report_date": "2026-12-14",
     "commercial": {
-      "net": -13260,
-      "gross_long": 38387,
-      "gross_short": 51647,
-      "percentile_52w": 78
+      "net": -15216,
+      "gross_long": 38007,
+      "gross_short": 53223,
+      "percentile_52w": 71
     },
     "large_spec": {
-      "net": 1701,
-      "gross_long": 26091,
-      "gross_short": 24390,
+      "net": 1371,
+      "gross_long": 24832,
+      "gross_short": 23461,
       "percentile_52w": 0
     },
     "small_spec": {
-      "net": -1071,
-      "gross_long": 6432,
-      "gross_short": 7503,
-      "percentile_52w": 0
+      "net": -596,
+      "gross_long": 6659,
+      "gross_short": 7255,
+      "percentile_52w": 11
     }
   }
 }
