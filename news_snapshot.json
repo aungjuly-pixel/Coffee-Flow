@@ -1,7 +1,27 @@
 {
-  "timestamp": "2026-12-19T00:44:34.007342+00:00",
+  "timestamp": "2026-12-22T02:46:11.504420+00:00",
   "count": 5,
   "articles": [
+    {
+      "title": "Korean Coffee Giant Mega MGC Makes US Debut in New York",
+      "summary": "South Korean coffee retail giant Mega MGC Coffee has entered the United States, bringing its formula of oversized drinks, relatively low prices and...",
+      "url": "https://dailycoffeenews.com/2026/12/21/korean-coffee-giant-mega-mgc-makes-us-debut-in-new-york/",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Mega-MGC-Coffee-logo-620x400.png",
+      "source": "Daily Coffee News",
+      "region": "Global Trade",
+      "category": "Market Wire",
+      "timeAgo": "14h ago"
+    },
+    {
+      "title": "7 Brew surpasses 1100 locations amid international expansion",
+      "summary": "Image: michael/stock.adobe.com. US drive-thru coffee chain 7 Brew has surpassed 1100 locations following the opening of more than 500 stores in 2026,...",
+      "url": "https://www.gcrmag.com/7-brew-surpasses-1100-locations-amid-international-expansion/",
+      "image": "https://www.gcrmag.com/wp-content/uploads/2026/12/AdobeStock_1800158937_Editorial_Use_Only.jpeg",
+      "source": "Global Coffee Report",
+      "region": "Commercial & Futures",
+      "category": "Industry",
+      "timeAgo": "4h ago"
+    },
     {
       "title": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
       "summary": "Global green coffee exports reached a record 123.91 million 60-kilogram bags in the 2025/26 coffee year, as a surge in robusta shipments more than...",
@@ -10,17 +30,17 @@
       "source": "Daily Coffee News",
       "region": "Global Trade",
       "category": "Market Wire",
-      "timeAgo": "7h ago"
+      "timeAgo": "3d ago"
     },
     {
-      "title": "Starbucks to refresh 100 coffeehouses across Canada in 2027",
-      "summary": "Image: Iryna/stock.adobe.com. Starbucks has announced plans to refresh 100 coffeehouses across 50 Canadian communities in fiscal 2027 as part of its...",
-      "url": "https://www.gcrmag.com/starbucks-to-refresh-100-coffeehouses-across-canada-in-2027/",
-      "image": "https://www.gcrmag.com/wp-content/uploads/2026/12/AdobeStock_833962119_Editorial_Use_Only.jpeg",
+      "title": "Starbucks founder Howard Schultz invests in Pura Vida Miami",
+      "summary": "Image: ManuPadilla/stock.adobe.com. Starbucks founder and Chairman Emeritus Howard Schultz has joined US wellness café chain Pura Vida Miami as an...",
+      "url": "https://www.gcrmag.com/starbucks-founder-howard-schultz-invests-in-pura-vida-miami/",
+      "image": "https://www.gcrmag.com/wp-content/uploads/2026/12/AdobeStock_296626461_Editorial_Use_Only.jpeg",
       "source": "Global Coffee Report",
       "region": "Commercial & Futures",
       "category": "Industry",
-      "timeAgo": "3d ago"
+      "timeAgo": "1d ago"
     },
     {
       "title": "Weekly Coffee News: The World AeroPress Champion + Supporting Public Broadcasting",
@@ -30,27 +50,7 @@
       "source": "Daily Coffee News",
       "region": "Global Trade",
       "category": "Market Wire",
-      "timeAgo": "11h ago"
-    },
-    {
-      "title": "Louis Dreyfus Company secures US$100 million loan to strengthen smallholder resilience",
-      "summary": "Indonesia is one of four regions whose smallholders are the target of the secured funding. Image: Louis Dreyfus Company. Louis Dreyfus Company B.V. and...",
-      "url": "https://www.gcrmag.com/louis-dreyfus-company-secures-us100-million-loan-to-strengthen-smallholder-resilience/",
-      "image": "https://www.gcrmag.com/wp-content/uploads/2026/12/Asia-Coffee-Agronomist-Desmond-filtring-Coffee-1-1024x682-1.jpg",
-      "source": "Global Coffee Report",
-      "region": "Commercial & Futures",
-      "category": "Industry",
       "timeAgo": "3d ago"
-    },
-    {
-      "title": "Sustainable Harvest Bringing Let’s Talk Coffee to Guatemala in 2027",
-      "summary": "Seattle-based green coffee trading company Sustainable Harvest is bringing its long-running Let’s Talk Coffee event to Antigua, Guatemala, in 2027....",
-      "url": "https://dailycoffeenews.com/2026/12/17/sustainable-harvest-bringing-lets-talk-coffee-to-guatemala-in-2027/",
-      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/LTC-2025-panel-620x414.jpg",
-      "source": "Daily Coffee News",
-      "region": "Global Trade",
-      "category": "Market Wire",
-      "timeAgo": "1d ago"
     }
   ]
 }
