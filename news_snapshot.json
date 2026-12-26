@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T01:29:12.712166+00:00",
+  "timestamp": "2026-12-26T01:25:51.524334+00:00",
   "count": 5,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "source": "Daily Coffee News",
       "region": "Global Trade",
       "category": "Market Wire",
-      "timeAgo": "11h ago"
+      "timeAgo": "1d ago"
     },
     {
       "title": "Monin opens US$44 million manufacturing and R&D facility in India",
@@ -20,7 +20,7 @@
       "source": "Global Coffee Report",
       "region": "Commercial & Futures",
       "category": "Industry",
-      "timeAgo": "2d ago"
+      "timeAgo": "3d ago"
     },
     {
       "title": "Weekly Coffee News: Coffee Reforestation in Brazil + Nespresso Capsule Weight Backlash",
@@ -30,7 +30,7 @@
       "source": "Daily Coffee News",
       "region": "Global Trade",
       "category": "Market Wire",
-      "timeAgo": "11h ago"
+      "timeAgo": "1d ago"
     },
     {
       "title": "Sustainable Harvest announces Let’s Talk Coffee 2027 in Guatemala",
@@ -40,7 +40,7 @@
       "source": "Global Coffee Report",
       "region": "Commercial & Futures",
       "category": "Industry",
-      "timeAgo": "2d ago"
+      "timeAgo": "3d ago"
     },
     {
       "title": "2026 in Review: Big Coffee Got Even Bigger",
@@ -50,7 +50,7 @@
       "source": "Daily Coffee News",
       "region": "Global Trade",
       "category": "Market Wire",
-      "timeAgo": "1d ago"
+      "timeAgo": "2d ago"
     }
   ]
 }

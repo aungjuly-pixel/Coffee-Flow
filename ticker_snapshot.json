@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T01:29:10.560277+00:00",
+  "timestamp": "2026-12-26T01:25:49.381391+00:00",
   "arabica_spot_cents_lb": 293.15,
   "arabica_change_pct": -0.78,
   "arabica_up": false,
@@ -75,8 +75,8 @@
       }
     ]
   },
-  "usd_brl": 5.64,
-  "usd_brl_change_pct": -0.06,
+  "usd_brl": 5.65,
+  "usd_brl_change_pct": -0.23,
   "usd_brl_up": false,
   "market_status": "ACTIVE",
   "benchmark": "ICE KC=F / RC",
