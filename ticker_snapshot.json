@@ -1,34 +1,34 @@
 {
-  "timestamp": "2027-01-01T01:57:34.863708+00:00",
-  "arabica_spot_cents_lb": 281.45,
-  "arabica_change_pct": -0.81,
+  "timestamp": "2027-01-02T02:04:33.946319+00:00",
+  "arabica_spot_cents_lb": 282.0,
+  "arabica_change_pct": -0.62,
   "arabica_up": false,
-  "sma20": 282.23,
-  "sma50": 282.71,
-  "robusta_price_mt": 3234,
-  "robusta_change_pct": -0.81,
+  "sma20": 282.26,
+  "sma50": 282.72,
+  "robusta_price_mt": 3240,
+  "robusta_change_pct": -0.62,
   "robusta_up": false,
-  "ice_stocks": "459k",
-  "ice_stocks_up": true,
+  "ice_stocks": "458k",
+  "ice_stocks_up": false,
   "ice_stocks_detail": {
-    "short_label": "459k",
-    "is_up": true,
-    "status_badge": "ACCUMULATION",
-    "report_date": "2026-12-30",
-    "total_bags": 459126,
+    "short_label": "458k",
+    "is_up": false,
+    "status_badge": "DRAWDOWN",
+    "report_date": "2026-12-31",
+    "total_bags": 457876,
     "top_ports": [
       {
         "code": "ANT",
         "label": "Antwerp Port (EU Warehouse)",
         "bags": 420195,
-        "delta": "+1.7%",
+        "delta": "Unchanged",
         "share_pct": 92
       },
       {
         "code": "HOU",
         "label": "Houston Terminal (US Gulf)",
         "bags": 25059,
-        "delta": "-1.1%",
+        "delta": "Unchanged",
         "share_pct": 5
       },
       {
@@ -41,8 +41,8 @@
       {
         "code": "MIAMI",
         "label": "Miami Terminal (US South)",
-        "bags": 5182,
-        "delta": "Unchanged",
+        "bags": 3932,
+        "delta": "-24.1%",
         "share_pct": 3
       },
       {
@@ -85,55 +85,55 @@
       "time": "2025-12-31",
       "close": 348.75,
       "sma20": 373.07,
-      "sma50": 390.91
+      "sma50": 390.88
     },
     {
       "time": "2026-01-02",
       "close": 357.3,
       "sma20": 370.75,
-      "sma50": 390.13
+      "sma50": 390.08
     },
     {
       "time": "2026-01-05",
       "close": 359.35,
       "sma20": 368.12,
-      "sma50": 389.43
+      "sma50": 389.37
     },
     {
       "time": "2026-01-06",
       "close": 373.85,
       "sma20": 366.5,
-      "sma50": 389.08
+      "sma50": 389.02
     },
     {
       "time": "2026-01-07",
       "close": 375.45,
       "sma20": 365.47,
-      "sma50": 388.79
+      "sma50": 388.71
     },
     {
       "time": "2026-01-08",
       "close": 372.35,
       "sma20": 364.38,
-      "sma50": 388.44
+      "sma50": 388.36
     },
     {
       "time": "2026-01-09",
       "close": 357.65,
       "sma20": 362.22,
-      "sma50": 387.8
+      "sma50": 387.71
     },
     {
       "time": "2026-01-12",
       "close": 356.05,
       "sma20": 359.75,
-      "sma50": 387.15
+      "sma50": 387.05
     },
     {
       "time": "2026-01-13",
       "close": 360.25,
       "sma20": 357.9,
-      "sma50": 386.61
+      "sma50": 386.5
     },
     {
       "time": "2026-01-14",
@@ -1589,9 +1589,9 @@
     },
     {
       "time": "2026-12-31",
-      "close": 281.45,
-      "sma20": 282.23,
-      "sma50": 282.71
+      "close": 282.0,
+      "sma20": 282.26,
+      "sma50": 282.72
     }
   ],
   "cot_history": [

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:57:37.072649+00:00",
+  "timestamp": "2027-01-02T02:04:34.719736+00:00",
   "count": 5,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "source": "Daily Coffee News",
       "region": "Global Trade",
       "category": "Market Wire",
-      "timeAgo": "10h ago"
+      "timeAgo": "1d ago"
     },
     {
       "title": "Monin opens US$44 million manufacturing and R&D facility in India",
@@ -20,7 +20,7 @@
       "source": "Global Coffee Report",
       "region": "Commercial & Futures",
       "category": "Industry",
-      "timeAgo": "9d ago"
+      "timeAgo": "10d ago"
     },
     {
       "title": "Design Details: A Sea of Light at Demer Coffee Roasters in Busan",
@@ -30,7 +30,7 @@
       "source": "Daily Coffee News",
       "region": "Global Trade",
       "category": "Market Wire",
-      "timeAgo": "1d ago"
+      "timeAgo": "2d ago"
     },
     {
       "title": "Sustainable Harvest announces Let’s Talk Coffee 2027 in Guatemala",
@@ -40,7 +40,7 @@
       "source": "Global Coffee Report",
       "region": "Commercial & Futures",
       "category": "Industry",
-      "timeAgo": "9d ago"
+      "timeAgo": "10d ago"
     },
     {
       "title": "Coffee Drinkers Show Differences in Gut Bacteria and Intestinal Movement",
@@ -50,7 +50,7 @@
       "source": "Daily Coffee News",
       "region": "Global Trade",
       "category": "Market Wire",
-      "timeAgo": "1d ago"
+      "timeAgo": "2d ago"
     }
   ]
 }
